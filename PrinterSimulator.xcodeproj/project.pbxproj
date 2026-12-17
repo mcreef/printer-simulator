@@ -1,0 +1,459 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0BAB9E431F6DB8BEDAF0DE62 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = 36D2F602DB64B1A9FF45E792 /* AppIcon.icon */; };
+		2505A4B73A4E2479CD9754D6 /* IPPCore.swift in Sources */ = {isa = PBXBuildFile; fileRef = D7CFA275C42350424FC31F38 /* IPPCore.swift */; };
+		30F27974BDC662484B35E2A6 /* PrinterEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 87E7DD1C12442EA1BE504C93 /* PrinterEditorView.swift */; };
+		3FECB0A30C0624118D1FE9BA /* PrinterSimulatorApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = BB038234A1666DFF44C54279 /* PrinterSimulatorApp.swift */; };
+		4186F76FB4CD8CCFDA063689 /* JobAnalyzer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 783604D8FA7B117B24640A07 /* JobAnalyzer.swift */; };
+		510C879D36C8243E48F1CDD6 /* IPPCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6A74035B73A31DAE6CBF86DF /* IPPCodec.swift */; };
+		6D1B25468F7673074A89D6DD /* TestPage.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4BB3FD677210DB7564F87194 /* TestPage.swift */; };
+		7EEBE60741B0F00D8360E3D6 /* PrintJob.swift in Sources */ = {isa = PBXBuildFile; fileRef = 436BB8B3E822B8B8E5C81498 /* PrintJob.swift */; };
+		99374BC6B4A81D36B7A59711 /* HTTPServer.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE19E28F8B41982099422F74 /* HTTPServer.swift */; };
+		9ADA2CFD5616FFB20C9239BB /* PrinterAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2AAC7FF954FE2039ED789A41 /* PrinterAttributes.swift */; };
+		9B80EE7D3C78C5EF1C622A48 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 24EB6E27423D78B0663DDA96 /* SettingsView.swift */; };
+		9C45D7FAE3F2F1E9A58A6730 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 232339AC1B4CC5C7052645AB /* SidebarView.swift */; };
+		9ECBA3F1E8CF9AA5DA33BF4D /* PrinterIcon.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6392AA037C50C85C3373A236 /* PrinterIcon.swift */; };
+		B9168F15B477C0F77B21D467 /* JobDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F53BD442430BCEC9EE5675E1 /* JobDetailView.swift */; };
+		BE4818954A1E97DCC824DDCA /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 720D79A5D8920BB13A83C4A4 /* Localizable.xcstrings */; };
+		BEEE6DE25AC20ED84452441F /* CUPSManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 80DB963D7410F67FB8FEDC29 /* CUPSManager.swift */; };
+		C58F6D7DDD759D4D996C8A8A /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 423808FB35A95BFB5EDED4F8 /* ContentView.swift */; };
+		E14B8E614F2D0278A51DAC9F /* VirtualPrinter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0B9DD1C9D51C6937FCAD8E19 /* VirtualPrinter.swift */; };
+		E600DCAE34DDC8BFE8432B0F /* Media.swift in Sources */ = {isa = PBXBuildFile; fileRef = EB57F55BA2E92C6650A2DEEA /* Media.swift */; };
+		E6639CEBCC4CE61AD9D36131 /* IPPService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 79F00882A0A61FFC685778AA /* IPPService.swift */; };
+		E793B5CFD5E779A6326A0D2E /* JobListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = BE8EF7CBCF16D387E1662FAD /* JobListView.swift */; };
+		ED48635D788DC6ECA8B17042 /* AppStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = E55410BA8E0E150BAA5D0119 /* AppStore.swift */; };
+		F54EF4148B3EEDEA548A03B2 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 62A2D457E946408D0FA5B1E5 /* AboutView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0B9DD1C9D51C6937FCAD8E19 /* VirtualPrinter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VirtualPrinter.swift; sourceTree = "<group>"; };
+		232339AC1B4CC5C7052645AB /* SidebarView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SidebarView.swift; sourceTree = "<group>"; };
+		24EB6E27423D78B0663DDA96 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		2AAC7FF954FE2039ED789A41 /* PrinterAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrinterAttributes.swift; sourceTree = "<group>"; };
+		36D2F602DB64B1A9FF45E792 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = wrapper.icon; path = AppIcon.icon; sourceTree = "<group>"; };
+		423808FB35A95BFB5EDED4F8 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
+		436BB8B3E822B8B8E5C81498 /* PrintJob.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrintJob.swift; sourceTree = "<group>"; };
+		4BB3FD677210DB7564F87194 /* TestPage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TestPage.swift; sourceTree = "<group>"; };
+		62A2D457E946408D0FA5B1E5 /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		6392AA037C50C85C3373A236 /* PrinterIcon.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrinterIcon.swift; sourceTree = "<group>"; };
+		6A74035B73A31DAE6CBF86DF /* IPPCodec.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPPCodec.swift; sourceTree = "<group>"; };
+		720D79A5D8920BB13A83C4A4 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
+		783604D8FA7B117B24640A07 /* JobAnalyzer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobAnalyzer.swift; sourceTree = "<group>"; };
+		79F00882A0A61FFC685778AA /* IPPService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPPService.swift; sourceTree = "<group>"; };
+		80DB963D7410F67FB8FEDC29 /* CUPSManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CUPSManager.swift; sourceTree = "<group>"; };
+		87E7DD1C12442EA1BE504C93 /* PrinterEditorView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrinterEditorView.swift; sourceTree = "<group>"; };
+		948AA5C1DDFACE2C9674E829 /* PrinterSimulator.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PrinterSimulator.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		BB038234A1666DFF44C54279 /* PrinterSimulatorApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PrinterSimulatorApp.swift; sourceTree = "<group>"; };
+		BE19E28F8B41982099422F74 /* HTTPServer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HTTPServer.swift; sourceTree = "<group>"; };
+		BE8EF7CBCF16D387E1662FAD /* JobListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobListView.swift; sourceTree = "<group>"; };
+		D7CFA275C42350424FC31F38 /* IPPCore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = IPPCore.swift; sourceTree = "<group>"; };
+		E55410BA8E0E150BAA5D0119 /* AppStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppStore.swift; sourceTree = "<group>"; };
+		EB57F55BA2E92C6650A2DEEA /* Media.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Media.swift; sourceTree = "<group>"; };
+		F53BD442430BCEC9EE5675E1 /* JobDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JobDetailView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		070E5F73A26593ED6876B399 /* PrinterSimulator */ = {
+			isa = PBXGroup;
+			children = (
+				36D2F602DB64B1A9FF45E792 /* AppIcon.icon */,
+				720D79A5D8920BB13A83C4A4 /* Localizable.xcstrings */,
+				BB038234A1666DFF44C54279 /* PrinterSimulatorApp.swift */,
+				CCA64EDF5F37348EF18F61C7 /* IPP */,
+				2462883621FA658237AA64D6 /* Model */,
+				175DFB67BF42FE996D143023 /* Server */,
+				B630CF01C71CF8F323712C44 /* Store */,
+				626B3A17680282C9CF3B97E4 /* System */,
+				68B4B4713CC41524F27AE7C7 /* Views */,
+			);
+			path = PrinterSimulator;
+			sourceTree = "<group>";
+		};
+		175DFB67BF42FE996D143023 /* Server */ = {
+			isa = PBXGroup;
+			children = (
+				BE19E28F8B41982099422F74 /* HTTPServer.swift */,
+				79F00882A0A61FFC685778AA /* IPPService.swift */,
+				2AAC7FF954FE2039ED789A41 /* PrinterAttributes.swift */,
+				6392AA037C50C85C3373A236 /* PrinterIcon.swift */,
+			);
+			path = Server;
+			sourceTree = "<group>";
+		};
+		2462883621FA658237AA64D6 /* Model */ = {
+			isa = PBXGroup;
+			children = (
+				783604D8FA7B117B24640A07 /* JobAnalyzer.swift */,
+				EB57F55BA2E92C6650A2DEEA /* Media.swift */,
+				436BB8B3E822B8B8E5C81498 /* PrintJob.swift */,
+				0B9DD1C9D51C6937FCAD8E19 /* VirtualPrinter.swift */,
+			);
+			path = Model;
+			sourceTree = "<group>";
+		};
+		626B3A17680282C9CF3B97E4 /* System */ = {
+			isa = PBXGroup;
+			children = (
+				80DB963D7410F67FB8FEDC29 /* CUPSManager.swift */,
+				4BB3FD677210DB7564F87194 /* TestPage.swift */,
+			);
+			path = System;
+			sourceTree = "<group>";
+		};
+		68B4B4713CC41524F27AE7C7 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				62A2D457E946408D0FA5B1E5 /* AboutView.swift */,
+				423808FB35A95BFB5EDED4F8 /* ContentView.swift */,
+				F53BD442430BCEC9EE5675E1 /* JobDetailView.swift */,
+				BE8EF7CBCF16D387E1662FAD /* JobListView.swift */,
+				87E7DD1C12442EA1BE504C93 /* PrinterEditorView.swift */,
+				24EB6E27423D78B0663DDA96 /* SettingsView.swift */,
+				232339AC1B4CC5C7052645AB /* SidebarView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		76CC597F66986C6D78E8BBFD /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				948AA5C1DDFACE2C9674E829 /* PrinterSimulator.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		9622682D9EEFABFD2D459BBE = {
+			isa = PBXGroup;
+			children = (
+				070E5F73A26593ED6876B399 /* PrinterSimulator */,
+				76CC597F66986C6D78E8BBFD /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B630CF01C71CF8F323712C44 /* Store */ = {
+			isa = PBXGroup;
+			children = (
+				E55410BA8E0E150BAA5D0119 /* AppStore.swift */,
+			);
+			path = Store;
+			sourceTree = "<group>";
+		};
+		CCA64EDF5F37348EF18F61C7 /* IPP */ = {
+			isa = PBXGroup;
+			children = (
+				6A74035B73A31DAE6CBF86DF /* IPPCodec.swift */,
+				D7CFA275C42350424FC31F38 /* IPPCore.swift */,
+			);
+			path = IPP;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A33F28EDCF72F9EE5EA9525D /* PrinterSimulator */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E9474779AE772E8913EB08A9 /* Build configuration list for PBXNativeTarget "PrinterSimulator" */;
+			buildPhases = (
+				FFDA09765142054E14993E5D /* Sources */,
+				AC0CC092CF73E19ABE3719C6 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PrinterSimulator;
+			packageProductDependencies = (
+			);
+			productName = PrinterSimulator;
+			productReference = 948AA5C1DDFACE2C9674E829 /* PrinterSimulator.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		B31FE3C518ABFF2088CAC42C /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+					A33F28EDCF72F9EE5EA9525D = {
+						DevelopmentTeam = 9SUD8792TH;
+						ProvisioningStyle = Manual;
+					};
+				};
+			};
+			buildConfigurationList = 21628B1487F2D5E1871444E8 /* Build configuration list for PBXProject "PrinterSimulator" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				de,
+				en,
+			);
+			mainGroup = 9622682D9EEFABFD2D459BBE;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 76CC597F66986C6D78E8BBFD /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A33F28EDCF72F9EE5EA9525D /* PrinterSimulator */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		AC0CC092CF73E19ABE3719C6 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0BAB9E431F6DB8BEDAF0DE62 /* AppIcon.icon in Resources */,
+				BE4818954A1E97DCC824DDCA /* Localizable.xcstrings in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		FFDA09765142054E14993E5D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				F54EF4148B3EEDEA548A03B2 /* AboutView.swift in Sources */,
+				ED48635D788DC6ECA8B17042 /* AppStore.swift in Sources */,
+				BEEE6DE25AC20ED84452441F /* CUPSManager.swift in Sources */,
+				C58F6D7DDD759D4D996C8A8A /* ContentView.swift in Sources */,
+				99374BC6B4A81D36B7A59711 /* HTTPServer.swift in Sources */,
+				510C879D36C8243E48F1CDD6 /* IPPCodec.swift in Sources */,
+				2505A4B73A4E2479CD9754D6 /* IPPCore.swift in Sources */,
+				E6639CEBCC4CE61AD9D36131 /* IPPService.swift in Sources */,
+				4186F76FB4CD8CCFDA063689 /* JobAnalyzer.swift in Sources */,
+				B9168F15B477C0F77B21D467 /* JobDetailView.swift in Sources */,
+				E793B5CFD5E779A6326A0D2E /* JobListView.swift in Sources */,
+				E600DCAE34DDC8BFE8432B0F /* Media.swift in Sources */,
+				7EEBE60741B0F00D8360E3D6 /* PrintJob.swift in Sources */,
+				9ADA2CFD5616FFB20C9239BB /* PrinterAttributes.swift in Sources */,
+				30F27974BDC662484B35E2A6 /* PrinterEditorView.swift in Sources */,
+				9ECBA3F1E8CF9AA5DA33BF4D /* PrinterIcon.swift in Sources */,
+				3FECB0A30C0624118D1FE9BA /* PrinterSimulatorApp.swift in Sources */,
+				9B80EE7D3C78C5EF1C622A48 /* SettingsView.swift in Sources */,
+				9C45D7FAE3F2F1E9A58A6730 /* SidebarView.swift in Sources */,
+				6D1B25468F7673074A89D6DD /* TestPage.swift in Sources */,
+				E14B8E614F2D0278A51DAC9F /* VirtualPrinter.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		5F518911CC3688E721D36C61 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "Developer ID Application";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Printer Simulator";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 REBE Solutions UG (haftungsbeschränkt). GPL-3.0.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0.0;
+				OTHER_CODE_SIGN_FLAGS = "--timestamp";
+				PRODUCT_BUNDLE_IDENTIFIER = solutions.rebe.PrinterSimulator;
+				PRODUCT_NAME = "Printer Simulator";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Release;
+		};
+		96EF08968ACF768EA0A81802 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 9SUD8792TH;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		BFEABDAE11975ABFAE828008 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "-";
+				CODE_SIGN_STYLE = Manual;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_APP_SANDBOX = NO;
+				ENABLE_HARDENED_RUNTIME = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = "Printer Simulator";
+				INFOPLIST_KEY_LSApplicationCategoryType = "public.app-category.developer-tools";
+				INFOPLIST_KEY_NSHumanReadableCopyright = "© 2026 REBE Solutions UG (haftungsbeschränkt). GPL-3.0.";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/../Frameworks",
+				);
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MARKETING_VERSION = 1.0.0;
+				PRODUCT_BUNDLE_IDENTIFIER = solutions.rebe.PrinterSimulator;
+				PRODUCT_NAME = "Printer Simulator";
+				SDKROOT = macosx;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+			};
+			name = Debug;
+		};
+		E0221C21525E332A1D26C60A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 9SUD8792TH;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = macosx;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		21628B1487F2D5E1871444E8 /* Build configuration list for PBXProject "PrinterSimulator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E0221C21525E332A1D26C60A /* Debug */,
+				96EF08968ACF768EA0A81802 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E9474779AE772E8913EB08A9 /* Build configuration list for PBXNativeTarget "PrinterSimulator" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				BFEABDAE11975ABFAE828008 /* Debug */,
+				5F518911CC3688E721D36C61 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = B31FE3C518ABFF2088CAC42C /* Project object */;
+}
