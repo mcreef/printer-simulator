@@ -33,6 +33,10 @@ echo "› Verifying signature …"
 codesign --verify --deep --strict "$APP"
 codesign -dv --verbose=2 "$APP" 2>&1 | grep -E "^Authority=Developer ID Application|flags="
 lipo -archs "$APP/Contents/MacOS/$APP_NAME"
+if codesign -d --entitlements - "$APP" 2>/dev/null | grep -q get-task-allow; then
+  echo "✗ get-task-allow entitlement found – notarization would fail." >&2
+  exit 1
+fi
 
 echo "› Creating $DMG …"
 STAGING="$BUILD/dmg-staging"

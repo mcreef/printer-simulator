@@ -4,3 +4,6 @@ xcuserdata/
 *.xcuserstate
 .DS_Store
 *.dmg
+
+# iCloud conflict copies
+* 2.*
